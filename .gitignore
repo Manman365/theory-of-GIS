@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Obsidian: 只忽略本地窗口/工作区状态，其他配置保留同步
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspace.json.bak
+
+# Claudian 本地会话缓存
+.claudian/sessions/
+
+# 临时文件
+*.tmp
+*.swp
